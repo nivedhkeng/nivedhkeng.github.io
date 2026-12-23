@@ -4,97 +4,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nivedh K - Security Researcher">
+
     <title>Nivedh K | Security Researcher</title>
 
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Icons -->
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <style>
-        * {
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fff;
+            color: #000;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: #ffffff;
-            color: #222222;
-            line-height: 1.7;
+            line-height: 1.5;
         }
 
         .container {
-            max-width: 760px;
-            margin: 85px auto;
-            padding: 0 25px;
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 0 20px;
         }
 
-        /* Header */
-
-        .profile h1 {
-            font-size: 32px;
-            font-weight: 600;
-            letter-spacing: -1px;
-            margin-bottom: 3px;
+        h1 {
+            font-size: 2em;
+            font-weight: bold;
+            color: #000;
+            margin: 0 0 8px 0;
         }
 
-        .profile .role {
-            font-size: 16px;
-            color: #666666;
-            margin-bottom: 17px;
+        h5 {
+            font-size: 0.83em;
+            font-weight: bold;
+            color: #000;
+            margin: 0 0 15px 0;
         }
-
-        /* Social links */
 
         .social-links {
             display: flex;
-            align-items: center;
-            gap: 22px;
-            margin-bottom: 12px;
+            gap: 16px;
+            margin-bottom: 10px;
         }
 
         .social-links a {
-            color: #444444;
-            font-size: 19px;
+            color: #000;
+            font-size: 17px;
             text-decoration: none;
-            transition: color 0.2s ease;
         }
 
         .social-links a:hover {
-            color: #1769aa;
+            color: #555;
         }
 
-        /* Email */
-
         .email {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            color: #555555;
+            color: #000;
             font-size: 14px;
             text-decoration: none;
         }
 
-        .email:hover {
-            color: #1769aa;
+        .email i {
+            margin-right: 6px;
         }
 
-        /* Responsive */
+        .email:hover {
+            color: #555;
+        }
 
         @media (max-width: 600px) {
             .container {
-                margin: 55px auto;
-            }
-
-            .profile h1 {
-                font-size: 28px;
+                margin-top: 35px;
             }
         }
     </style>
@@ -104,11 +82,11 @@
 
     <main class="container">
 
-        <header class="profile">
+        <header>
 
             <h1>Nivedh K</h1>
 
-            <p class="role">Security Researcher</p>
+            <h5>Security Researcher</h5>
 
             <div class="social-links">
 
@@ -128,7 +106,7 @@
 
             </div>
 
-            <a class="email" href="mailto:nivedhkeng@gmail.com">
+            <a href="mailto:nivedhkeng@gmail.com" class="email">
                 <i class="fa-regular fa-envelope"></i>
                 nivedhkeng@gmail.com
             </a>
@@ -139,5 +117,3 @@
 
 </body>
 </html>
-
-
