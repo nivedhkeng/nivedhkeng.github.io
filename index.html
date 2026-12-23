@@ -9,7 +9,7 @@
     <title>Nivedh K | Security Researcher</title>
     <meta name="description" content="Nivedh K - Security Researcher">
 
-    <!-- Reference stylesheet -->
+    <!-- Original reference stylesheet -->
     <link rel="stylesheet"
           href="https://giocher.com/assets/css/main.css">
 
@@ -18,67 +18,103 @@
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <style>
-        
-/* Wider laptop layout */
-.page-content .wrapper {
-    max-width: 1100px !important;
-    width: 90% !important;
-}
+        /* Main layout */
+        .page-content .wrapper {
+            max-width: 1100px !important;
+            width: 90% !important;
+        }
 
-/* Name: larger, preserve original stylesheet color */
-.post-header .post-title {
-    font-size: 68px !important;
-    font-weight: 400 !important;
-    letter-spacing: -2px;
-    line-height: 1.15;
-    margin-bottom: 12px;
-}
+        /* Top-right navigation */
+        .quick-nav {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 28px;
+            padding: 15px 0 25px;
+            margin-bottom: 15px;
+        }
 
-.post-header .post-title strong {
-    font-weight: 700 !important;
-}
+        .quick-nav a {
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+        }
 
-/* Profession: larger, preserve original stylesheet color */
-.post-header .post-description {
-    font-size: 23px !important;
-    font-weight: 400 !important;
-    line-height: 1.5;
-    margin-top: 5px;
-    margin-bottom: 20px;
-}
+        .quick-nav a:hover {
+            text-decoration: underline;
+        }
 
-/* Social icons aligned left */
-.social {
-    text-align: left !important;
-}
+        /* Name */
+        .post-header .post-title {
+            font-size: 68px !important;
+            font-weight: 400 !important;
+            letter-spacing: -2px;
+            line-height: 1.15;
+            margin-bottom: 12px;
+        }
 
-.social .contacticon {
-    display: block;
-    text-align: left !important;
-}
+        .post-header .post-title strong {
+            font-weight: 700 !important;
+        }
 
-.social .contacticon a {
-    margin-right: 12px;
-}
+        /* Profession */
+        .post-header .post-description {
+            font-size: 23px !important;
+            font-weight: 400 !important;
+            line-height: 1.5;
+            margin-top: 5px;
+            margin-bottom: 20px;
+        }
 
-/* Mobile */
-@media screen and (max-width: 600px) {
-    .page-content .wrapper {
-        width: auto !important;
-    }
+        /* Social icons */
+        .social {
+            text-align: left !important;
+            margin-left: 0 !important;
+        }
 
-    .post-header .post-title {
-        font-size: 43px !important;
-    }
+        .social .contacticon {
+            display: block;
+            text-align: left !important;
+        }
 
-    .post-header .post-description {
-        font-size: 19px !important;
-    }
-}
+        .social .contacticon a {
+            margin-right: 12px;
+        }
 
+        /* Reserved content sections */
+        .content-section {
+            margin-top: 40px;
+            scroll-margin-top: 20px;
+        }
 
+        .content-section h2 {
+            margin-bottom: 15px;
+        }
 
+        /* Mobile */
+        @media screen and (max-width: 600px) {
+            .page-content .wrapper {
+                width: auto !important;
+            }
 
+            .post-header .post-title {
+                font-size: 43px !important;
+            }
+
+            .post-header .post-description {
+                font-size: 19px !important;
+            }
+
+            .quick-nav {
+                justify-content: flex-end;
+                gap: 18px;
+                padding-bottom: 20px;
+            }
+
+            .quick-nav a {
+                font-size: 14px;
+            }
+        }
     </style>
 </head>
 
@@ -88,6 +124,13 @@
         <div class="wrapper">
 
             <div class="post">
+
+                <!-- TOP RIGHT NAVIGATION -->
+                <nav class="quick-nav">
+                    <a href="#news">News</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#about">About</a>
+                </nav>
 
                 <!-- PROFILE HEADER -->
                 <header class="post-header">
@@ -144,10 +187,51 @@
                 <p><strong>Research interests:</strong></p>
 
                 <ul>
-                    <li>Theory,Foundations and Security of Operating systems</li>
-                    <li>Researching Malicious Files</li>
-                    <li>Reverse Engineering of ELFs,Tracking and monitoring threat actors</li>
+                    <li>Researching Malicious Files for Security and Privacy</li>
+                    <li>Theory, Foundations and Security Properties of OS</li>
+                    <li>Reverse Engineering of ELFs</li>
+                    <li>Tracking of Threat Actors</li>
                 </ul>
+
+                <hr>
+
+                <!-- NEWS SECTION -->
+                <section id="news" class="content-section">
+                    <h2>News</h2>
+
+                    <!-- News content will be added later -->
+
+                </section>
+
+                <hr>
+
+                <!-- PROJECTS SECTION -->
+                <section id="projects" class="content-section">
+                    <h2>Projects</h2>
+
+                    <!-- Projects will be added later -->
+
+                </section>
+
+                <hr>
+
+                <!-- AWARDS SECTION -->
+                <section id="awards" class="content-section">
+                    <h2>Awards</h2>
+
+                    <!-- Awards will be added later -->
+
+                </section>
+
+                <hr>
+
+                <!-- ABOUT SECTION -->
+                <section id="about" class="content-section">
+                    <h2>About</h2>
+
+                    <!-- About information will be added later -->
+
+                </section>
 
             </div>
 
