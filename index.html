@@ -2,306 +2,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nivedh Keng — Security Researcher">
-  <title>Nivedh Keng</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nivedh K - Security Researcher">
+    <title>Nivedh K | Security Researcher</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    html {
-      scroll-behavior: smooth;
-    }
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    body {
-      margin: 0 auto;
-      padding: 34px 24px 70px;
-      max-width: 850px;
-      color: #252525;
-      background: #fff;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 14px;
-      line-height: 1.65;
-    }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 22px;
-      margin-bottom: 38px;
-      font-size: 13px;
-    }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #ffffff;
+            color: #222222;
+            line-height: 1.7;
+        }
 
-    a {
-      color: #2873a8;
-      text-decoration: none;
-    }
+        .container {
+            max-width: 760px;
+            margin: 85px auto;
+            padding: 0 25px;
+        }
 
-    a:hover {
-      text-decoration: underline;
-    }
+        /* Header */
 
-    h1 {
-      font-size: 29px;
-      font-weight: 500;
-      margin: 0;
-      letter-spacing: -0.7px;
-    }
+        .profile h1 {
+            font-size: 32px;
+            font-weight: 600;
+            letter-spacing: -1px;
+            margin-bottom: 3px;
+        }
 
-    h2 {
-      font-size: 21px;
-      font-weight: 500;
-      margin: 34px 0 15px;
-    }
+        .profile .role {
+            font-size: 16px;
+            color: #666666;
+            margin-bottom: 17px;
+        }
 
-    h3 {
-      font-size: 16px;
-      font-weight: 500;
-    }
+        /* Social links */
 
-    .subtitle {
-      margin-top: 2px;
-      color: #555;
-      font-size: 14px;
-    }
+        .social-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            margin-bottom: 12px;
+        }
 
-    .profile {
-      margin: 25px 0;
-    }
+        .social-links a {
+            color: #444444;
+            font-size: 19px;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
 
-    .profile img {
-      width: 145px;
-      height: 165px;
-      object-fit: cover;
-      display: block;
-    }
+        .social-links a:hover {
+            color: #1769aa;
+        }
 
-    .muted {
-      color: #777;
-      font-size: 12px;
-    }
+        /* Email */
 
-    hr {
-      border: 0;
-      border-top: 1px solid #dedede;
-      margin: 26px 0;
-    }
+        .email {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #555555;
+            font-size: 14px;
+            text-decoration: none;
+        }
 
-    ul {
-      padding-left: 22px;
-    }
+        .email:hover {
+            color: #1769aa;
+        }
 
-    li {
-      padding-left: 2px;
-      margin-bottom: 5px;
-    }
+        /* Responsive */
 
-    .news-item {
-      margin-bottom: 13px;
-    }
+        @media (max-width: 600px) {
+            .container {
+                margin: 55px auto;
+            }
 
-    .date {
-      color: #666;
-      white-space: nowrap;
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 12px 0 20px;
-    }
-
-    .filters button {
-      font-family: inherit;
-      font-size: 12px;
-      padding: 5px 10px;
-      border: 1px solid #ddd;
-      background: white;
-      color: #444;
-      cursor: pointer;
-    }
-
-    .filters button.active {
-      background: #eee;
-      border-color: #aaa;
-    }
-
-    .publication {
-      margin-bottom: 15px;
-    }
-
-    .publication p {
-      margin: 3px 0;
-    }
-
-    footer {
-      border-top: 1px solid #dedede;
-      margin-top: 45px;
-      padding-top: 15px;
-      color: #888;
-      font-size: 12px;
-    }
-
-    @media (max-width: 600px) {
-      body {
-        padding: 24px 19px 50px;
-      }
-
-      nav {
-        gap: 15px;
-        margin-bottom: 30px;
-      }
-
-      h1 {
-        font-size: 26px;
-      }
-
-      .date {
-        white-space: normal;
-      }
-    }
-  </style>
+            .profile h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-  <nav>
-    <a href="#about">about</a>
-    <a href="#words">words</a>
-    <a href="#news">news</a>
-    <a href="#projects">projects</a>
-    <a href="#publications">publications</a>
-  </nav>
+    <main class="container">
 
-  <main>
-    <section id="about">
-      <h1>Nivedh Keng</h1>
-      <div class="subtitle">Security Researcher</div>
+        <header class="profile">
 
-      <div class="profile">
-        <!-- Add your photograph here -->
-        <!-- <img src="profile.jpg" alt="Nivedh Keng"> -->
-      </div>
+            <h1>Nivedh K</h1>
 
-      <hr>
+            <p class="role">Security Researcher</p>
 
-      <p>
-        Research interests:
-      </p>
+            <div class="social-links">
 
-      <ul>
-        <li>[Research interest 1]</li>
-        <li>[Research interest 2]</li>
-        <li>[Research interest 3]</li>
-        <li>[Research interest 4]</li>
-      </ul>
+                <a href="https://github.com/nivedhkeng"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
 
-      <p>
-        [A short introduction about yourself and your work.]
-      </p>
+                <a href="https://www.linkedin.com/in/nivedh-k-950b43397/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
 
-      <p>
-        Find me on
-        <a href="#">GitHub</a> and
-        <a href="#">LinkedIn</a>.
-      </p>
-    </section>
+            </div>
 
-    <section id="words">
-      <h2>Words</h2>
-      <p>
-        Technical notes, research write-ups, and thoughts
-        on security.
-      </p>
-      <ul>
-        <li>[First research article]</li>
-        <li>[Second research article]</li>
-      </ul>
-    </section>
+            <a class="email" href="mailto:nivedhkeng@gmail.com">
+                <i class="fa-regular fa-envelope"></i>
+                nivedhkeng@gmail.com
+            </a>
 
-    <section id="news">
-      <h2>News</h2>
+        </header>
 
-      <div class="news-item">
-        <span class="date">[Date]</span> |
-        [Research update or achievement.]
-      </div>
-
-      <div class="news-item">
-        <span class="date">[Date]</span> |
-        [Project announcement or publication.]
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <ul>
-        <li>[Security research project] —
-          <a href="#">Code</a>
-        </li>
-        <li>[Open-source security tool] —
-          <a href="#">Code</a>
-        </li>
-      </ul>
-    </section>
-
-    <section id="publications">
-      <h2>Publications</h2>
-
-      <div class="filters">
-        <button class="active" data-filter="all">All</button>
-        <button data-filter="research">Research</button>
-        <button data-filter="security">Security</button>
-        <button data-filter="other">Other</button>
-      </div>
-
-      <div class="publication" data-category="research">
-        <p><strong>[Research publication title]</strong></p>
-        <p>[Authors and publication details]</p>
-        <a href="#">Paper</a>
-      </div>
-
-      <div class="publication" data-category="security">
-        <p><strong>[Security research write-up]</strong></p>
-        <p>[Publication details]</p>
-        <a href="#">Read</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    © <span id="year"></span> Nivedh Keng.
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-
-    const buttons = document.querySelectorAll(".filters button");
-    const publications =
-      document.querySelectorAll(".publication");
-
-    buttons.forEach(button => {
-      button.addEventListener("click", () => {
-        buttons.forEach(b => b.classList.remove("active"));
-        button.classList.add("active");
-
-        const filter = button.dataset.filter;
-
-        publications.forEach(publication => {
-          publication.style.display =
-            filter === "all" ||
-            publication.dataset.category === filter
-              ? "block"
-              : "none";
-        });
-      });
-    });
-  </script>
+    </main>
 
 </body>
 </html>
+
+
