@@ -4,75 +4,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Nivedh K | Security Researcher</title>
 
     <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #fff;
-            color: #000;
             margin: 0;
-            padding: 0;
-            line-height: 1.5;
+            background: #fff;
+            color: #111;
+            font-family: Arial, Helvetica, sans-serif;
         }
 
         .container {
-            max-width: 850px;
-            margin: 45px auto;
-            padding: 0 20px;
+            max-width: 900px;
+            margin: 65px auto;
+            padding: 0 25px;
         }
 
         h1 {
-            font-size: 2em;
-            font-weight: bold;
-            color: #000;
-            margin: 0 0 8px 0;
+            font-size: 52px;
+            font-weight: 700;
+            letter-spacing: -2px;
+            line-height: 1.15;
+            color: #111;
+            margin: 0 0 12px;
         }
 
-        h5 {
-            font-size: 0.83em;
-            font-weight: bold;
-            color: #000;
-            margin: 0 0 15px 0;
+        .profession {
+            font-size: 25px;
+            font-weight: 400;
+            color: #111;
+            margin: 0 0 25px;
         }
 
         .social-links {
             display: flex;
-            gap: 16px;
-            margin-bottom: 10px;
+            gap: 22px;
+            margin-bottom: 17px;
         }
 
         .social-links a {
-            color: #000;
-            font-size: 17px;
+            color: #111;
+            font-size: 25px;
             text-decoration: none;
         }
 
-        .social-links a:hover {
-            color: #555;
-        }
-
-        .email {
-            color: #000;
-            font-size: 14px;
-            text-decoration: none;
-        }
-
-        .email i {
-            margin-right: 6px;
-        }
-
+        .social-links a:hover,
         .email:hover {
             color: #555;
         }
 
+        .email {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 17px;
+            color: #111;
+            text-decoration: none;
+        }
+
         @media (max-width: 600px) {
             .container {
-                margin-top: 35px;
+                margin-top: 45px;
+            }
+
+            h1 {
+                font-size: 42px;
+            }
+
+            .profession {
+                font-size: 21px;
             }
         }
     </style>
@@ -83,13 +90,11 @@
     <main class="container">
 
         <header>
-
             <h1>Nivedh K</h1>
 
-            <h5>Security Researcher</h5>
+            <p class="profession">Security Researcher</p>
 
             <div class="social-links">
-
                 <a href="https://github.com/nivedhkeng"
                    target="_blank"
                    rel="noopener noreferrer"
@@ -103,14 +108,12 @@
                    aria-label="LinkedIn">
                     <i class="fa-brands fa-linkedin"></i>
                 </a>
-
             </div>
 
-            <a href="mailto:nivedhkeng@gmail.com" class="email">
+            <a class="email" href="mailto:nivedhkeng@gmail.com">
                 <i class="fa-regular fa-envelope"></i>
                 nivedhkeng@gmail.com
             </a>
-
         </header>
 
     </main>
