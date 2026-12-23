@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nivedh Keng — Security Researcher">
+  <title>Nivedh Keng</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0 auto;
+      padding: 34px 24px 70px;
+      max-width: 850px;
+      color: #252525;
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin-bottom: 38px;
+      font-size: 13px;
+    }
+
+    a {
+      color: #2873a8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      font-size: 29px;
+      font-weight: 500;
+      margin: 0;
+      letter-spacing: -0.7px;
+    }
+
+    h2 {
+      font-size: 21px;
+      font-weight: 500;
+      margin: 34px 0 15px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .subtitle {
+      margin-top: 2px;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .profile {
+      margin: 25px 0;
+    }
+
+    .profile img {
+      width: 145px;
+      height: 165px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .muted {
+      color: #777;
+      font-size: 12px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #dedede;
+      margin: 26px 0;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      padding-left: 2px;
+      margin-bottom: 5px;
+    }
+
+    .news-item {
+      margin-bottom: 13px;
+    }
+
+    .date {
+      color: #666;
+      white-space: nowrap;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 20px;
+    }
+
+    .filters button {
+      font-family: inherit;
+      font-size: 12px;
+      padding: 5px 10px;
+      border: 1px solid #ddd;
+      background: white;
+      color: #444;
+      cursor: pointer;
+    }
+
+    .filters button.active {
+      background: #eee;
+      border-color: #aaa;
+    }
+
+    .publication {
+      margin-bottom: 15px;
+    }
+
+    .publication p {
+      margin: 3px 0;
+    }
+
+    footer {
+      border-top: 1px solid #dedede;
+      margin-top: 45px;
+      padding-top: 15px;
+      color: #888;
+      font-size: 12px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 24px 19px 50px;
+      }
+
+      nav {
+        gap: 15px;
+        margin-bottom: 30px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .date {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#about">about</a>
+    <a href="#words">words</a>
+    <a href="#news">news</a>
+    <a href="#projects">projects</a>
+    <a href="#publications">publications</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h1>Nivedh Keng</h1>
+      <div class="subtitle">Security Researcher</div>
+
+      <div class="profile">
+        <!-- Add your photograph here -->
+        <!-- <img src="profile.jpg" alt="Nivedh Keng"> -->
+      </div>
+
+      <hr>
+
+      <p>
+        Research interests:
+      </p>
+
+      <ul>
+        <li>[Research interest 1]</li>
+        <li>[Research interest 2]</li>
+        <li>[Research interest 3]</li>
+        <li>[Research interest 4]</li>
+      </ul>
+
+      <p>
+        [A short introduction about yourself and your work.]
+      </p>
+
+      <p>
+        Find me on
+        <a href="#">GitHub</a> and
+        <a href="#">LinkedIn</a>.
+      </p>
+    </section>
+
+    <section id="words">
+      <h2>Words</h2>
+      <p>
+        Technical notes, research write-ups, and thoughts
+        on security.
+      </p>
+      <ul>
+        <li>[First research article]</li>
+        <li>[Second research article]</li>
+      </ul>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+
+      <div class="news-item">
+        <span class="date">[Date]</span> |
+        [Research update or achievement.]
+      </div>
+
+      <div class="news-item">
+        <span class="date">[Date]</span> |
+        [Project announcement or publication.]
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>[Security research project] —
+          <a href="#">Code</a>
+        </li>
+        <li>[Open-source security tool] —
+          <a href="#">Code</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <div class="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="research">Research</button>
+        <button data-filter="security">Security</button>
+        <button data-filter="other">Other</button>
+      </div>
+
+      <div class="publication" data-category="research">
+        <p><strong>[Research publication title]</strong></p>
+        <p>[Authors and publication details]</p>
+        <a href="#">Paper</a>
+      </div>
+
+      <div class="publication" data-category="security">
+        <p><strong>[Security research write-up]</strong></p>
+        <p>[Publication details]</p>
+        <a href="#">Read</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Nivedh Keng.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    const buttons = document.querySelectorAll(".filters button");
+    const publications =
+      document.querySelectorAll(".publication");
+
+    buttons.forEach(button => {
+      button.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        publications.forEach(publication => {
+          publication.style.display =
+            filter === "all" ||
+            publication.dataset.category === filter
+              ? "block"
+              : "none";
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
